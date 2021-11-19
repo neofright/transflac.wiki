@@ -1,1 +1,2 @@
-Welcome to the transflac wiki!
+macOS Does not provide `realpath` so you must:
+`brew install coreutils`
